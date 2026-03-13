@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisanal Coffee Shop - Every Sip Tells a Story</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d26c1e",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211811",
+                        "sage": "#4a5d4e",
+                        "espresso": "#1a120b"
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>.grain-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.03;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCSNsaiSBKrgi6iw_i8avLr1XdM1sCdO7E3Tm9BPOPYruMsXLd7JvQR8_PGxfbTFQMPqoXKMR0HdRIzAlPwulaV08qNvENfFttpaxpcqaQrhN0umLUgazMVSjZ1IqgrE74uVYoIfG080mk6Nl_PSYeF_5dGNk-CsfBHrKnmCVEXXkaApZIFmvyVvz_WasfJxhA64Xhil8R3yPAMsoOjGjMPCQ-Rhh68jSXy0ispjAWU2mTR3fvW1KUTm2uARZgxFfat94I91smfQbw)
+    }
+.hero-gradient {
+    background: linear-gradient(to bottom, rgba(33, 24, 17, 0.3), rgba(33, 24, 17, 0.8))
+    }</style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+<div class="grain-overlay"></div>
+<!-- Section 1: Header/Navbar -->
+<header class="sticky top-0 z-40 w-full border-b border-white/10 bg-background-dark/95 backdrop-blur-md">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2 group cursor-pointer">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:rotate-12 transition-transform">coffee</span>
+<span class="text-xl font-bold tracking-tight text-white">Artisanal Brew</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors" href="#">Our Story</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors" href="#">Shop</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-white/5 rounded-full transition-colors relative">
+<span class="material-symbols-outlined text-white">shopping_bag</span>
+<span class="absolute top-1 right-1 w-4 h-4 bg-primary text-[10px] font-bold flex items-center justify-center rounded-full">3</span>
+</button>
+<button class="md:hidden p-2 text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<!-- Section 2: Hero -->
+<section class="relative h-[80vh] min-h-[600px] w-full flex items-center overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Steaming cup of artisanal coffee on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWsewo_TxE6RhHKdYXyABiHiOWQOsh03Y54BLO6EgQXVia0u21T35i8sF_HSxZGyUf8rE_Cifv75ooekEg-BelAg_FNfwP7mdhAO-ygsiOZKBLbGeFd_cxnH3ZjXBPnjoJhhTecl59WPMbL-OUq6_MLfr90kP54xLqlr45Cl0rrxFSgeGGGbZDAmLoiejX3uqiEimiovbNQEkk7Il8AYDAai8Pf_B8yPqsY83Lw4ZHtHPznU0uCd1jMVXJar1cYuOfKrrDo5ldgXY"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+<h1 class="text-5xl md:text-7xl font-black text-white italic leading-tight mb-6">
+                Every Sip <br class="hidden sm:block"/> Tells a Story
+            </h1>
+<p class="text-lg md:text-xl text-slate-200 max-w-xl mb-10 leading-relaxed">
+                Expertly roasted small-batch beans delivered from our roastery to your doorstep. Experience the warmth of tradition.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg font-bold transition-all transform hover:scale-105">
+                    Order Now
+                </button>
+<button class="border-2 border-white/30 hover:border-white text-white px-8 py-4 rounded-lg font-bold backdrop-blur-sm transition-all">
+                    View Menu
+                </button>
+</div>
+</div>
+</section>
+<!-- Section 3: About Strip -->
+<section class="bg-background-dark border-y border-white/5 py-12">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex items-center gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-4xl">eco</span>
+<div>
+<h3 class="font-bold text-white">Single Origin Beans</h3>
+<p class="text-sm text-slate-400">Directly sourced from ethical farms</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 border-y md:border-y-0 md:border-x border-white/10">
+<span class="material-symbols-outlined text-primary text-4xl">local_fire_department</span>
+<div>
+<h3 class="font-bold text-white">Roasted Fresh Daily</h3>
+<p class="text-sm text-slate-400">Roasted in small batches every morning</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4">
+<span class="material-symbols-outlined text-primary text-4xl">local_shipping</span>
+<div>
+<h3 class="font-bold text-white">Free Shipping</h3>
+<p class="text-sm text-slate-400">On all orders over $40</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Featured Products -->
+<section class="py-24 max-w-7xl mx-auto px-4">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-3xl font-bold mb-2">Seasonal Favorites</h2>
+<p class="text-slate-500 dark:text-slate-400">Our hand-picked selections for this month.</p>
+</div>
+<a class="text-primary font-bold hover:underline" href="#">See All Products</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card Loop (x8) -->
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bag of Espresso Blend coffee beans" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcisO000HCDIAZZ8ze0kXON_rCBXgG8vyd5nJXlzMVFGmjaTT6zUPEc2CiNhf31M5qxzXWi3xtBjV5OC-hIGytwTLDCCtxXnSATdsTne-poQYhSHjGP114N9C4tIyaCpdn-jTQcDLKO_mTDW8XnU5K-Ij5gtss79vmeraHE2zDbQNBjSQtzIofMDZ_TsdDeRiFrC9nHXWG6-6Rm8c2rMwlrHRLbOx_hvCSPwMze1oorL0aSl9ycDwKEyFIWvdwZ0RlYmZJi8V1oEk"/>
+<button class="absolute top-4 right-4 bg-white/90 dark:bg-black/50 p-2 rounded-full backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</button>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg">Espresso Roast</h3>
+<span class="font-bold text-primary">$18.00</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Dark and chocolatey with notes of molasses and toasted nuts.</p>
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span>
+<span class="text-xs font-bold">4.9 (124 reviews)</span>
+</div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                        Add to Bag
+                    </button>
+</div>
+</div>
+<!-- Repeat Cards with different random IDs for variety -->
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bag of Light Roast Ethiopian coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5HZJ-JARvALon96EDWPJpJ5s64sfbn3moDcMSzCoUcj7N3hIwTRQBhFqXouWEF9V_8p120qHDM8LB6PcPhWgRY0bZvkKhxzFCWtYBlBKEet_IRIS-Afn6t71RsoSczThdZ2vBnUf0r7vv-1OvIlmSwleUTBK6bIZ3T6SXvDTKnPNKBTtF_fcy4pVhmwvMRdiQJrHmkUbIso6ngLsoIJLF2-DEd1kQFuA35WZ31ym1bWrF8p15yoR2SvIzIRrqvuWsnZiIw37SZT4"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Ethiopian Yirgacheffe</h3><span class="font-bold text-primary">$22.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Floral notes with a bright citrus finish. Perfect for pour-over.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.8 (89 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bag of Medium Roast Colombian coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl4rwc94wyj4ZA0KNLSIw_5ESWZqFazfF8MMFSsBue4-Z5_iKRF2MxIpLGMdYBRWj-cGxNX9gIK-S7S1IGuEiIEf-a8f0wCgPxcdwRtGKURUcV1Jkm_YZtdce6oXJhUp3CWsyfIQHl-1m6jvThRWS0YUhN5IS_HQyye9xwgQO0D8gDyTrLz-8u3Q7CINGQq4axEvi7X8E0UTSA6xWB6ySrc9UBhhIeERmxpseZZUo5jCUzrO2zhbiHTapipcreEF6CYteYW-OagGI"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Colombian Gold</h3><span class="font-bold text-primary">$19.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Classic caramel sweetness with a smooth, balanced body.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.7 (210 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bag of Decaf roast coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB3y6q_TmTuVVZ9sgsUWZl6ffksfPjGhiz8T3IimxyClA8rSff9lXGwARKnR06raNnmf_MegUwfKk8uRlHQ5gwtf32qjXK--2JIWYZpDI4eMFbvC3prnUVQ9zz_8WkUpBiUTAAGDreSVxLXbQ_nA5VRcgIeRDqtFhEBvwk2xj1b-qi0UrBwXCqwWb2HcyIY4kvAHgIgMIqkizH7TeOav1cklZ9GKsbfyyhlfC6arefkvEVlXRnqoPD7o1j1KOuLQNA7Gbozai19cY"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Night Owl Decaf</h3><span class="font-bold text-primary">$18.50</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Rich flavor without the buzz. Swiss water processed.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.9 (56 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Coffee French Press equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmh0aQCo2DexZwELASq9uiMa3SoWWGkiIWfi5QXTrukQlhKfOvF-6sdfkt1fBccnB6VThpVQbmqMNiN970YT3JtpUVdBP2aUlJ_SHprcxcD-kDRnDDcR9OKgJ5_TD8erw5_GifvnHx1YZ8jQteFOjKPGoVVrf227ceGfBZIXw4EIa16jiPAUrtRTTOSOTlkKuRn9U3NWpoFHUIeQdepXnFh27Le2r1xbl9yJSN-8q1AAAzaMJO5Aqs26in2I66YoqROINuqUy4bqw"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Glass French Press</h3><span class="font-bold text-primary">$35.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Heat-resistant borosilicate glass with stainless steel filter.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.9 (340 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Manual coffee grinder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8dGQVoBWfRrq9Amt1UisYlBX7umzMemiggbvMw7l4_1DD0CtFHgZ64vOsiD-aCTaO6A9_O79jKESYkLPEVqkBOTzEZL9XmiB7Y9oNdKPR7QNEcuzNC6aqvdABgerXAX2P6hRV5EM13ptM9zF3AN3DGacuvIafBdpm9EschZbJ3PNBS2ui7jf3ICnjc8WAOECesfXs2a_iCeWwh4c876-E2C1AbU_fWBxL-7CQt0ucOb7_Gve5Vyl2Ee0g0oUVnRAIPkg2jy90NM4"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Ceramic Burr Grinder</h3><span class="font-bold text-primary">$45.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Adjustable grind settings for the perfect morning brew.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.6 (156 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Bag of Sumatra Dark Roast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHTofFt8dZCXvjJNvtrtdn7USkbXLIb6BfkUAJadc92mVxL0sMgoibdI27iPc6HYS4KNyE8nChEYx2Q4B97XG1Z32PuKTdHcJUTOwjWjpqZh7EFuShnmPXqsYkB-i2MsDhi6CvewLYZ55EMXjBYQ89s6f2DGUinvFtD3FYmxg6QWpFsPQ47Bqlqw8ue-qPloV1Du_iUzs2KLaMgWpbGu7UddHpo2gUQUZW3EGRfN3FVB_aRPn4HLKMyjD-7faxj2HGhfNK33OFyM"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">Sumatra Mandheling</h3><span class="font-bold text-primary">$21.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Earthy and complex with a heavy body and low acidity.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">4.8 (72 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+<div class="group bg-white dark:bg-background-dark/50 rounded-xl overflow-hidden border border-slate-200 dark:border-white/5 hover:shadow-2xl transition-all hover:-translate-y-1">
+<div class="aspect-square overflow-hidden"><img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Pour over coffee kit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC67YwdtUyaWglAb7yJhofHZy7hHHEeyyJSY7BuRh2F__vZBqb5pGww-qo6F_TfVpMl-PG0a2hgfqQmce0cBHuE-_pzE_mns0uSzWKdoMPvVwai4KiB0--yBCeIR0utjjvWVEUH14dVPWP6LygqFupGrm-_FTfb52UW5ZLfEejJaiW1gVk_4UMNe0WgK4jvfVfbbgNmTfOxIkOY4OOjh2lcI_0LNOB-45HPv0aa9au_Uzw3Il5AETISyFoz-MzD0jEVH8P_Ol6fVMI"/></div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2"><h3 class="font-bold text-lg">V60 Starter Kit</h3><span class="font-bold text-primary">$28.00</span></div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Everything you need to start your pour-over journey.</p>
+<div class="flex items-center gap-1 mb-4"><span class="material-symbols-outlined text-yellow-500 text-sm fill-current">star</span><span class="text-xs font-bold">5.0 (18 reviews)</span></div>
+<button class="w-full bg-slate-100 dark:bg-white/5 hover:bg-primary hover:text-white py-2 rounded font-bold transition-colors flex items-center justify-center gap-2"><span class="material-symbols-outlined text-lg">add_shopping_cart</span>Add to Bag</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Our Story -->
+<section class="bg-white/5 py-24">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<img class="rounded-xl shadow-2xl relative z-10" data-alt="Barista carefully pouring coffee in a rustic shop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM0K3zxeSW5WsWnT4TDpJyv_ZWFavl6BYgdB7nkkJxaeSbuySn9ud2pdNe6hWNPJr0WBwr3Gj1Lrfenpy0YvUGiabZ9hqSVza9CD305f8Uo-qQRBoXjkZWxc3UffBxc9h2e2UXpeqck-UoIJHN_i9uNnajlV3LnpNrnVcGBlFC88Ni2zjksBeh35XVdXKyeZ9wFXI8dftdVfXrPCLUzrLTkym4zxB9pNhWvycwWx78sKjoqUyMecE_6Aen6Pbepl2PHkXhXF8Q2AA"/>
+<div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-primary rounded-xl -z-0"></div>
+</div>
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">Since 1994</span>
+<h2 class="text-4xl font-bold mb-6">Our Passion for the Perfect Pour</h2>
+<p class="text-slate-400 text-lg leading-relaxed mb-8">
+                    It started in a small garage in Portland with a single vintage roaster and a dream. Today, we travel across the globe to find the most unique coffee cherries, building direct relationships with farmers who care as much as we do.
+                </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold group" href="#">
+                    Learn more about our heritage
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Section 6: Bestsellers Badge Row -->
+<section class="py-24 max-w-7xl mx-auto px-4 overflow-hidden">
+<h2 class="text-2xl font-bold mb-10 text-center">Current Bestsellers</h2>
+<div class="flex gap-6 overflow-x-auto pb-8 scrollbar-hide">
+<!-- Simple Card x6 -->
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling coffee blend packaging" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC38pnIZlSat7n_YCtKTn-x2wQUD596FImthPvR0WjpBfwu4YY69F3xU0VdGwwqczsrg2ooTwz_fOfRP06666bw_Y60cyUB3CuY8eB80T-5IgLaGY5MF6XXn1cu4sKfEZAW1cuKPzwImzeplhPxCI2HXTRJrwDTIE_MYMQwnOanPyAs64uMWZRFazSi1uBdOE-zBmy1n4nM1XZviVO-FD6H8yVI0_WIQSmkKs4onxCzqswXV0HnS7h8Bys7dDw8lNKrhYTZ7umgZnc"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Breakfast Blend</h4>
+<p class="text-xs text-slate-500">$16.50</p>
+</div>
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling coffee equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUaS6piL1svUa0D2aUl0vLDjrGkSWfBw5IUEHGUcfkwxswyKfoWEV7mAOq0K8qpGEFeQkNZNDyWPA10ugRA6ko406Z2j1uUAvjimIQN3y_JDD5r6s_CyjN7bhQqWsRLvjJLK-BLLUpc3QAWFzjwDdMiOfCvl3QWYEiWzepZDsBM_UAQ5R7D5H6AaJd2AZ8sGrZ2ejhJanpNcS7Zpr0HXVt2olrbMvfvsiBmek_mLIqVKEUXHvq-yp0WOUEDym8sMOEk5XJWEu-SXs"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Artisanal Mug</h4>
+<p class="text-xs text-slate-500">$24.00</p>
+</div>
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling whole bean coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_K_wCROMcQ1iIPJT0jab119xko3mTHTO8AqAu2sbztUVAhrEAGx_lHH9UUZatdWvokW-M16Luo_BbY9KPL6fVmnNDQNW6NMa4k0Vc9aqjej36UmyuYPXGmqcQdLpI0T7R0-jm805FxLzuMKG13t3TECN123BQa8esCHWYIkjwmdU6Bs0VxNyLx3qNQgxRnZSCTS-dj8doUn5JN-3bTnfZL4Cbw7m2ECMGWXYojNS2KxZMVGt1v5Er2dQSAnhR5jILB7VHEjxreaQ"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Guatemalan Hue</h4>
+<p class="text-xs text-slate-500">$20.00</p>
+</div>
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling espresso accessories" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx81ieVk9j3YUNO0h4PjKWh0VN375_qSuWXQNSFANsIHnq043he5T8sqC0ybWh5-fW3KCUJX41hzzy_VlzaHhn4zH3g3Gns0YaemPx4AI59LrI0khj4MjTEtfREBjVk7cAS6BPGCC6Fe4lOcAe3LXl9SgLS-vusL90kF5Un1SAoW7k-Tl6YbGV_qcbWEtnqsBGhEjv5H5H3rCjeK71LEj3hxPv-udk0cdR1iC6qOjKMMdkw6VREASCN7CJq4Il606y_dlWQkAXLwI"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Precision Scale</h4>
+<p class="text-xs text-slate-500">$55.00</p>
+</div>
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling seasonal coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLvG1VDeSLX98IYQNOEaWtcmA5p3epC6m614H9WR-G6AQYrLugiskuX6svqlfUPSV-lycJzFSYquszoIg0803Zy4r-bnBIG0B8hO1z2Geg86m3utLrtg9raq3NXXCek1q_s9GNkXNkEyfhM7_I_1w0xqHjN2Ha8pWSJr1GsUlp70_qCqov8cHnhaeOl5F4lvuHDOevmGzbczeEjgEnB3IrjLTgahmNQ8m3gVBDGdm-XzgAdTkXUmhEnQivPL6SvuMko3ZpF1CAaFs"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Winter Roast</h4>
+<p class="text-xs text-slate-500">$19.50</p>
+</div>
+<div class="min-w-[200px] flex-shrink-0 group">
+<div class="relative mb-4">
+<img class="rounded-lg w-full aspect-[4/5] object-cover" data-alt="Bestselling coffee sampler" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXEIGUMRCV8wz43-d-tVba0y44ClkeiflzCM5ca1HMSeh3ZOG2ANBj0ILKE1NX0z6POStJTolAtN2-FvouLCrnyFmi0I1cBxBKBnyunqblQFMZ2oBwl8FjoyGR1_QsUy8pgM1zqn_PgQC7H7ZO_fqQeWWsVkE7xxldh_n1xauAHpUhebWQeQ_MzLq2Vclr1AdwyIAjqWiif7V_HR9gXuSpUQ4OnMikb1NLCyVcfEV95Ox7iRvIj-Err2A42lKYCA9dqs-su4G0kTI"/>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-black uppercase px-2 py-1 rounded">Bestseller</span>
+</div>
+<h4 class="font-bold group-hover:text-primary transition-colors">Taster Box</h4>
+<p class="text-xs text-slate-500">$32.00</p>
+</div>
+</div>
+</section>
+<!-- Section 7: Promotional Banner -->
+<section class="max-w-7xl mx-auto px-4 py-12">
+<div class="bg-espresso rounded-xl p-8 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8 border border-white/5 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-[100px] rounded-full"></div>
+<div class="z-10 text-center md:text-left">
+<h2 class="text-3xl md:text-5xl font-black text-white mb-4">Limited Edition: Kona Gold</h2>
+<p class="text-slate-400 mb-8 max-w-md">Our rarest micro-lot is here. Only 100 bags available worldwide. Don't miss the ultimate brew experience.</p>
+<div class="flex gap-4 justify-center md:justify-start items-center mb-8">
+<div class="bg-white/5 px-4 py-2 rounded-lg text-center">
+<span class="block text-2xl font-bold text-white">02</span>
+<span class="text-[10px] text-slate-500 uppercase">Days</span>
+</div>
+<div class="bg-white/5 px-4 py-2 rounded-lg text-center">
+<span class="block text-2xl font-bold text-white">14</span>
+<span class="text-[10px] text-slate-500 uppercase">Hrs</span>
+</div>
+<div class="bg-white/5 px-4 py-2 rounded-lg text-center">
+<span class="block text-2xl font-bold text-white">45</span>
+<span class="text-[10px] text-slate-500 uppercase">Min</span>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-4 rounded-full font-bold shadow-lg shadow-primary/20 transition-all active:scale-95">
+                    Claim Your Bag
+                </button>
+</div>
+<div class="w-full md:w-1/3 z-10">
+<img class="rounded-lg shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500" data-alt="Premium limited edition coffee packaging" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjob-WNlrHP7bmwxP-AlDB-sNG0pgiX4V2MIrw_Z-CwtCQrsCHHjML_dJS0YG9ZtpEybcmtEv1UEM5bbpB6_P7iN7qPn3m0x2xfOPv4jQnY6Zl7nnjtWJe6gyrolxVntQICStJr5xA7V2IyCvG1GP4YMjPpDK4ZHJ0wESBT2EaU9t7xQJFdyOl5cs4q_szUudjQZHruoAxbowozz_9fUWL6PEYpJMwO9o2Th9R_PdsiR8f7XS84s5qJ6LoUdJLsBJJ8zmqA9ZBubE"/>
+</div>
+</div>
+</section>
+<!-- Section 8: Testimonials -->
+<section class="bg-background-light py-24">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-3xl font-bold text-slate-900 mb-16 text-center">What our community says</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 opacity-10 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-9xl text-slate-300">format_quote</span>
+</div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+</div>
+<p class="text-slate-600 mb-6 italic">"The freshest coffee I've ever ordered online. The delivery was fast and the aroma when I opened the box was incredible."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-200"></div>
+<div>
+<p class="font-bold text-slate-900 text-sm">Sarah Jenkins</p>
+<p class="text-xs text-slate-400">Coffee Enthusiast</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 opacity-10 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-9xl text-slate-300">format_quote</span>
+</div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+</div>
+<p class="text-slate-600 mb-6 italic">"Their subscription service changed my mornings. I love getting a different roast every month. Highly recommended!"</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-200"></div>
+<div>
+<p class="font-bold text-slate-900 text-sm">Marcus Chen</p>
+<p class="text-xs text-slate-400">Daily Customer</p>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 opacity-10 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-9xl text-slate-300">format_quote</span>
+</div>
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+</div>
+<p class="text-slate-600 mb-6 italic">"The brewing equipment is top notch. They don't just sell coffee, they sell the whole experience. Truly artisanal."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-200"></div>
+<div>
+<p class="font-bold text-slate-900 text-sm">Elena Rodriguez</p>
+<p class="text-xs text-slate-400">Home Barista</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 9: Instagram Strip -->
+<section class="grid grid-cols-2 md:grid-cols-6 h-48 md:h-64 overflow-hidden">
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Aesthetic coffee cup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDheK75uCbI2lTuXQZEMXMim1R9BdsD2xjqmsPslZMOQDhEiXQ2nMmd84xUr_VfBn7vM_dWYsD613aSpMiRLPrZPS87MgDpIPS8H_WMKG4c8URLGhz7vV4m6SdA0hIB0Y8_GGl-wZ3nCOnr7hKXKocl0kltBlC0mfpTufNrY077Wd4nefIJPzSy18Nw0OZMlUhdUIiM2KI8ekwW_eUdxON9_4ZYDb37H4UK9AUjOLvcAqnkQ27Km2Bsnn4o-VLu6VI8_gNBwXZMEU"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Coffee beans roasting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk2bSBtsieb4O7E1gjAc410QtjxUO-LVJzbloVWg-fsIliJRqbtLFw0rYQ3ji3mnClrtU-YPrhvcaeEZohAKHEuJQoVYGGnfPpBR__b_G38ELMVSP2nN7i6ts81bbMnHEQJDK36FHZF1cbj9q4wGueFMY0AyvqYwpRXaIQ5n9dj9QWr59VymhtuJPoZZjvgkAyIMyUSlBVO5Szhg75QB-HIUeGFRLJPl8NA19kjtuV4_E4-_VHea1cXxqhkML9HuXIriibA49IcyM"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Cozy shop interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcBP0OVh3PKnlx_OSCkdshY1zba6CblJYLoA47EL90PhT5XGsmy3bUhKkStZIbRWClRtaG8424Dj-Kb-opD2xF3RYKWC7YJK0MD7mk__dtAWGGAA_Ec3ZAQMcQgteBzYlVa27irStFJRJ-dEyTak_He5oz51j-Fad_uQmF3278hP2wkuM-maG-9d_ijn-1Ash0q0HrswzO0IOGtsEGWb3KVURFqriXq7exHH37AKKuwrY56_PLd66IJ9e7eq50tk9LtwuBZVrLPOw"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Latte art design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOqjtf5M8_qYIEmVfFQ-oBW7ynazeIhruuQjpsOgRaObqP3IZsRffkGCiHBWhRjAmQcjkLRC7z4FeovntMNDZIEcEMt0c8nyruzCfev_CxJ_iWVr8gXPqgnke42HaLauZuGUy_fnBvcyyzZA1V3tAdAQqs0r6XzQYQygv08zfF1Eeo8xEjvO3CiiF3y9QvJZMIVSAxOcq6L5Rv42GMhsX2cBc7Y_zQtLtCHPq9Yh1rtxJ4LMc7Js1PDRwajRRlGLzAsKrG5F8kHAs"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Freshly baked pastries" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBJYtdxy_xqiXxR494Atith5_LYUqhR9mj5dxx7QEqzm0Uc_Tlj5bhgEMkVCx4F1tT_AQmIe0JPfGQErdTC7UHAnrU3HPeMfV0giFaDzSdviKNbMQrVJUixZFbOufOsW1lsZ3zncFv-xxk4jOnUsz5mOiw-7G0xtoRm3hHBobtZJ1BU3FYCjIPZPv1g4oWnJHXtorJTaW6L16gRnGk-jfsKET1AX9a5rPNwQlC1mTd47jnw8reE8IBpiKzvpwKyd3qMz8wqM5mBiE"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Instagram photo: Pouring coffee grounds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyziWzf1ncCye6PFlXCYyN3U1f-iu9VF3rS4o4SrI8azDktZELGLbi6mplz5HY5WlwG5jZjgkjHUoOVzdvJYAhFjKX1F8NsZjigLjsQOvaDoBpkbV36asuz9CyA8boNonjfDMqkC2GyjW-F3y53G135o-z2S7ytfiw5QaDkS_1OeXpPBbqs-uAswgXnS7Sjxo2jB_LEcLxwlxMt2KJngwcIGj1hHjffyJKrY1hEyB4-gfgeSqMyJsqz_okWkJHAbQLaKG41v8Kd90"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">camera_alt</span>
+</div>
+</div>
+</section>
+<!-- Section 10: Newsletter -->
+<section class="bg-sage py-24">
+<div class="max-w-4xl mx-auto px-4 text-center">
+<span class="material-symbols-outlined text-white text-5xl mb-6">mail</span>
+<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Join the Roast Club</h2>
+<p class="text-white/80 text-lg mb-10">Get 10% off your first order and stay updated with our latest roasts and brewing tips.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-1 px-6 py-4 rounded-lg bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Enter your email" type="email"/>
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-lg font-bold transition-colors shadow-lg active:scale-95" type="submit">
+                    Subscribe
+                </button>
+</form>
+</div>
+</section>
+<!-- Section 11: Footer -->
+<footer class="bg-espresso text-slate-400 py-16">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12 border-b border-white/5 pb-12">
+<div>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">coffee</span>
+<span class="text-xl font-bold text-white tracking-tight">Artisanal Brew</span>
+</div>
+<p class="text-sm leading-relaxed mb-6">Elevating your coffee ritual with ethically sourced beans and artisanal roasting techniques since 1994.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Our Menu</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Coffee Subscription</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Brew Guides</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Store Locator</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Customer Support</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Shipping Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Wholesale</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Visit Us</h4>
+<p class="text-sm mb-4">123 Roastery Ave,<br/>Portland, OR 97201</p>
+<p class="text-sm">Mon-Fri: 7am - 6pm<br/>Sat-Sun: 8am - 4pm</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+<p>© 2024 Artisanal Brew Co. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-white" href="#">Privacy Policy</a>
+<a class="hover:text-white" href="#">Terms of Service</a>
+<a class="hover:text-white" href="#">Cookies</a>
+</div>
+</div>
+</footer>
+</body></html>
